@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Taniti</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <button class="btn home-btn" aria-label="Home" onclick="location.href='index.html'">Home</button>
+    <div class="title">Taniti</div>
+    <div class="dropdown">
+      <button class="btn nav-btn" aria-haspopup="true" aria-expanded="false" id="navDropdownBtn">
+        Menu ▼
+      </button>
+      <nav class="dropdown-content" aria-label="Main Navigation" id="dropdownMenu">
+        <a href="sightseeing.html">Sightseeing</a>
+        <a href="entertainment.html">Entertainment</a>
+        <a href="food-lodging.html">Food & Lodging</a>
+        <a href="transportation.html">Transportation</a>
+        <a href="faqs.html">FAQs</a>
+        <a href="sitemap.html">Sitemap</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="welcome-text">Welcome to Taniti</h1>
+    <img
+      src="https://www.tripsavvy.com/thmb/e0NJvvBOBca-DlhIxqlgPejasYU=/750x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/scenic-view-of-beach-against-sky-1277099406-bfc3f093ef7343d5b9bceed4cabac60e.jpg"
+      alt="Scenic beach view of Taniti island"
+      class="main-image"
+    />
+
+<section id="usability-tasks" style="color: #004d40; font-weight: bold; margin-top: 2rem;">
+  <h2>Objective Usability Tasks</h2>
+  <ol style="text-align: left; max-width: 400px; margin: 0 auto; padding-left: 20px;">
+    <li>Does the island have volcanoes?</li>
+    <li>Does Taniti offer helicopter tour rides?</li>
+    <li>Can visitors go zip lining on Taniti?</li>
+    <li>What types of food are available on Taniti?</li>
+    <li>Are taxis available on Taniti?</li>
+  </ol>
+</section>
+
+
+<div style="text-align: center; margin-top: 2rem;">
+  <a href="index.html#usability-tasks" class="usability-link">
+    Objective Usability Tasks
+  </a>
+</div>
+
+
+
+
+  </main>
+
+  <footer class="footer">
+    <a href="sitemap.html" class="footer-link">Sitemap</a>
+  </footer>
+
+  <script>
+    const navBtn = document.getElementById('navDropdownBtn');
+    const dropdownMenu = document.getElementById('dropdownMenu');
+
+    navBtn.addEventListener('click', () => {
+      const expanded = navBtn.getAttribute('aria-expanded') === 'true' || false;
+      navBtn.setAttribute('aria-expanded', !expanded);
+      dropdownMenu.style.display = expanded ? 'none' : 'block';
+    });
+
+    window.addEventListener('click', e => {
+      if (!e.target.matches('.nav-btn')) {
+        dropdownMenu.style.display = 'none';
+        navBtn.setAttribute('aria-expanded', 'false');
+      }
+    });
+  </script>
+  <section>
+ 
+
+</body>
+</html>
+
+
